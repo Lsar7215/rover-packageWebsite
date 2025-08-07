@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rover Dashboard</title>
+    <script src="https://cdn.socket.io/4.3.2/socket.io.min.js"></script>
+    <script src="{{ url_for('static', filename='dashboard.js') }}"></script>
+</head>
+<body>
+    <h1>Rover Dashboard</h1>
+
+    <h2>Sensor Data</h2>
+    <p>Nox: <span id="nox">--</span></p>
+    <p>Depth: <span id="depth">--</span></p>
+
+    <h2>Controller State</h2>
+    <pre id="controller">--</pre>
+</body>
+</html>
